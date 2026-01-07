@@ -1,0 +1,1 @@
+# Open-GNN-Mini-Competition-Design-Launch-on-GitHub
